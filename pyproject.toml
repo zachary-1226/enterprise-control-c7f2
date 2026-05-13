@@ -1,0 +1,23 @@
+[project]
+name = "enterprisemanager"
+version = "1.0.0"
+description = "A personalized, lightweight enterprise resource management system."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Proprietary"}
+authors = [
+    {name = "Zachary"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Framework :: Django",
+]
+dependencies = [
+    "Django==5.0.3",
+    "asgiref==3.7.2",
+    "sqlparse==0.4.4",
+    "tzdata==2024.1",
+]
+
+[tool.setuptools]
+packages = ["empresa", "clientes", "funcionarios", "produtos", "login"]
